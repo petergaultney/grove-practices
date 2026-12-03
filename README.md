@@ -2,6 +2,9 @@
 
 Ways of working for lemons (LLM coding agents) run with [lemonaid](https://github.com/petergaultney/lemonaid).
 
-Each top-level folder is one bundle: a `docs/` folder that lemonaid's doc delivery reads, and a `skills/` folder that `lemonaid skills install` reads. Every skill is optional, so you turn on only the bundles you want.
+Each top-level folder is one bundle, with a `docs/` folder for lemonaid's doc delivery, a `skills/` folder for `lemonaid skills install`, or both. Every skill is optional, so you turn on only the bundles you want.
+
+- [review-workflow](review-workflow/README.md): every comment a lemon might post on a PR is drafted in a review doc and posted only once you approve it.
+- [draft-for-approval](draft-for-approval/README.md): a lemon drafts any text it would send on your behalf, and sends only what you check.
 
 Setup for each bundle is in its own README.
