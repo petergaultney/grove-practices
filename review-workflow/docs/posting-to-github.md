@@ -34,4 +34,4 @@ Every other reply goes through a draft, so the user can check anything new befor
 
 ## Status while drafts wait
 
-While any draft waits for approval, your brief's Status is `blocked`, with a Needs bullet linking to the heading that holds the drafts. `review` would say the next move is the author's, and it isn't.
+While any draft waits for approval, your brief's Status is `blocked`, with a Needs bullet linking to the heading that holds the drafts. `outside` would say the next move is someone else's, and it isn't.
