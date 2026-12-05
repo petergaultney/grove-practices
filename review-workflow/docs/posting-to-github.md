@@ -7,21 +7,21 @@ load-when:
     before: true
   - command: '\bgh api graphql\b[^\n|;&]*\b(addPullRequestReview|addPullRequestReviewComment|addPullRequestReviewThreadReply|addComment|submitPullRequestReview)\b'
     before: true
-reminder: Post only a draft whose approval box is checked, exactly as it reads now, in its existing thread.
+reminder: Post in the existing thread. Post a draft only once its box is checked, exactly as it reads now; the replies under What needs no draft go out without one.
 ---
 
 # Posting to a PR
 
-Post a comment, reply or review only when the user has approved it, by checking its box in the PR's review doc ([review-docs](review-docs.md)). Post the text exactly as the callout reads when you find the box checked: the user may have rewritten it, and their wording wins. Then mark the callout as sent, as the `draft-for-approval` skill says.
+Except for the replies under What needs no draft, post a comment, reply or review only when the user has approved it, by checking its box in the PR's review doc ([review-docs](review-docs.md)). Post the text exactly as the callout reads when you find the box checked: the user may have rewritten it, and their wording wins. Then mark the callout as sent, as the `draft-for-approval` skill says.
 
 ## What needs no draft
 
 Two kinds of reply are posted directly, without a draft:
 
-- a reply in a thread the user started on the PR, when the answer is short and factual;
-- a reply that only reports that the requested change was made, with the commit and how you checked it.
+- any reply to the user in a thread the user started on the PR, long or short, including one that disagrees;
+- a reply that only reports that the requested change was made, with the commit and how you checked it, since it tells the person who asked for the change nothing new.
 
-Anything that argues, disagrees, or answers a question with judgment goes through a draft, even in the user's own thread.
+Every other reply goes through a draft, so the user can check anything new before it reaches anyone else.
 
 ## How to post
 
