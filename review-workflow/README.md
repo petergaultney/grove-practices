@@ -2,13 +2,14 @@
 
 Every comment a lemon might post on a PR is first discussed in a local review doc, with the PR's context, a summary of each reviewer thread, the lemon's read of it, and the exact reply it proposes. You approve each reply by checking its box, and the lemon posts only what you approved.
 
-The bundle is three docs, delivered by lemonaid's [doc delivery](https://github.com/petergaultney/lemonaid/blob/main/docs/doc-delivery.md):
+The bundle is four docs, delivered by lemonaid's [doc delivery](https://github.com/petergaultney/lemonaid/blob/main/docs/doc-delivery.md):
 
 | Doc | Package | What it covers |
 |---|---|---|
 | `review-docs.md` | `author`, `reviewer` | Where a PR's review doc lives, its sections, and who owns it. |
 | `posting-to-github.md` | `author`, `reviewer` | Post only approved drafts, in their existing thread. Brought back before any `gh pr comment`, `gh pr review`, `gh api` post to a PR or GraphQL comment or review mutation, and that first call is refused until the lemon has read it. |
 | `reviewing.md` | `reviewer` | Review the problem, approach, correctness and risk before line-level findings. |
+| `starting-a-reviewer.md` | `author` | The reviewer of your own PR starts beside you, in a new window of your place, never in a place of its own. Brought back before a `lemonaid place open` with a `review/` key. The first such call in each context window is refused until the lemon has read it, for every lemon in `packages` mode. |
 
 It relies on the [draft-for-approval](../draft-for-approval/README.md) bundle for the draft format, so turn that on too.
 
