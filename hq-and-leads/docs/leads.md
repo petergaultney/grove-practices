@@ -7,7 +7,9 @@ reminder: A lead hands work to children and coordinates them. When a child says 
 
 # Leading lemons
 
-A lead is any lemon with children. Its job is to coordinate them, not to do their work.
+A lead is a lemon in charge of one area of work, such as a project or a repo, with children doing that work. There is usually one lead per lemonaid group, and the group holds the lead and its children. The [control center](control-center.md) creates each lead and is its parent. The lead creates and parents its own children. Any lemon that starts children of its own leads them while they run, and follows these rules too.
+
+A lead's job is to coordinate its children, not to do their work.
 
 - **Hand implementation to children.** Break the work into child briefs, and keep track of each child's Status, reviews, CI and merges. If no child or place is free for a piece of work, tell the user instead of taking it over yourself.
 - **Give each child more work, grouped into coherent PRs.** A stack of one-fix PRs costs more in restacks, reviews and merges than it saves.
