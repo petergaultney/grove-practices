@@ -5,6 +5,7 @@ Ways of working for lemons (LLM coding agents) run with [lemonaid](https://githu
 Each top-level folder is one bundle, with a `docs/` folder for lemonaid's doc delivery, a `skills/` folder for `lemonaid skills install`, or both. Every skill is optional, so you turn on only the bundles you want.
 
 - [grove-basics](grove-basics/README.md): how a group of lemons works for one user, with a place and a brief per unit of work, a Status that says whose move it is, and a final message that says whether to look. Start here.
+- [hq-and-leads](hq-and-leads/README.md): a control center that watches every lemon for you and creates the leads, and leads that each run one area of work through their children.
 - [writing](writing/README.md): frontmatter on every document a lemon creates, and a marker and signature on everything it writes, so you can tell who wrote what.
 - [pr-authoring](pr-authoring/README.md): a lemon opens its own PR as a draft, marks it ready once its reviewer is done, edits its description safely, and keeps your private setup out of public repos.
 - [review-workflow](review-workflow/README.md): every comment a lemon might post on a PR is drafted in a review doc and posted only once you approve it.
