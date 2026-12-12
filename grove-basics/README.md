@@ -2,15 +2,14 @@
 
 How a group of lemons works for one user without the user tracking each of them. Each unit of work gets its own place and a brief, a lemon's Status says whose move it is, lemons message each other instead of the user, and every turn ends with a final message that says whether the user needs to look.
 
-The bundle is three docs, delivered by lemonaid's [doc delivery](https://github.com/petergaultney/lemonaid/blob/main/docs/doc-delivery.md):
+The bundle is two docs, delivered by lemonaid's [doc delivery](https://github.com/petergaultney/lemonaid/blob/main/docs/doc-delivery.md):
 
 | Doc | Package | What it covers |
 |---|---|---|
 | `the-grove.md` | `grove` | The rules: places, briefs, session names, docs as conversations, messaging, final messages, Statuses, watching PRs and starting reviewers. |
 | `asking-the-user.md` | `grove` | Every question for the user is a section in a decisions doc, linked from the brief. Brought back on `lemonaid brief bullet` and `lemonaid brief status`, which a lemon runs to add a Needs bullet or set its Status. |
-| `leads.md` | none | How a lemon with children coordinates them, cleans up after them and restacks their PRs. Brought back when a lemon writes a child brief, tosses a place or reparents a child. |
 
-lemonaid's own `brief` skill has the commands. These docs are the practice on top of them. The [review-workflow](../review-workflow/README.md) and [draft-for-approval](../draft-for-approval/README.md) bundles fit with this one, and its rules point to them.
+How the control center and leads work is in the [hq-and-leads](../hq-and-leads/README.md) bundle. lemonaid's own `brief` skill has the commands. These docs are the practice on top of them. The [review-workflow](../review-workflow/README.md) and [draft-for-approval](../draft-for-approval/README.md) bundles fit with this one, and its rules point to them.
 
 ## Turning it on
 

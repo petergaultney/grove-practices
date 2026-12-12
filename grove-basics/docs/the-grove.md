@@ -11,8 +11,8 @@ These rules let many lemons work for one user at once without the user tracking 
 
 - A **worker** does one unit of work in one place. If nothing told you otherwise, you are a worker.
 - A **spawned worker** was started with a brief in `~/.lemons/brief/`. The brief is your task, and the lemon that wrote it is your parent, which you report to.
-- A **lead** is any lemon with children. It coordinates them instead of doing their work; [leads](leads.md) says how.
-- A **control center**, if the user runs one, watches every other lemon. A lemon is one only when its launch prompt says so.
+- A **lead** is a lemon in charge of one area of work, with children doing that work. It coordinates them instead of doing their work; [leads](../../hq-and-leads/docs/leads.md) says how.
+- A **control center** (HQ), if the user runs one, watches every other lemon and creates the leads. A lemon is one only when its launch prompt says so; [the control center](../../hq-and-leads/docs/control-center.md) says what it does.
 
 ## The rules
 
@@ -40,4 +40,4 @@ These rules let many lemons work for one user at once without the user tracking 
 9. **A question for the user goes in a doc,** never only in chat. [Asking the user](asking-the-user.md) says how.
 10. **Watch every PR you open,** from the turn you open it until it closes: `lemonaid brief pr add --self <url> "<what it does>"`, then keep `lemonaid watch --self` running.
 11. **Start a reviewer in the other harness yourself** in the same turn you open a PR, without asking. The review-workflow bundle in this repo says how the review runs.
-12. **A parent owns its children's cleanup and restacks.** [Leads](leads.md) says how.
+12. **A parent owns its children's cleanup and restacks.** [Leads](../../hq-and-leads/docs/leads.md) says how.
