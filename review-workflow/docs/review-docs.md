@@ -32,6 +32,8 @@ Headings use full words (`## Findings`, `## Risks`), not codes like F1.
 
 The PR's author lemon owns the doc. Any other lemon that adds to it appends under its own signed heading and leaves the author's blocks alone.
 
+When the user asks a question in the review doc, one lemon answers: the PR's author when one of the user's lemons wrote it, and otherwise the reviewer, unless the user names another.
+
 ## Keeping it true
 
 - Re-read the doc before each revision; the user and the reviewer may have edited it.
