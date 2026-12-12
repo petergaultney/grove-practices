@@ -6,6 +6,7 @@ Each top-level folder is one bundle, with a `docs/` folder for lemonaid's doc de
 
 - [grove-basics](grove-basics/README.md): how a group of lemons works for one user, with a place and a brief per unit of work, a Status that says whose move it is, and a final message that says whether to look. Start here.
 - [writing](writing/README.md): frontmatter on every document a lemon creates, and a marker and signature on everything it writes, so you can tell who wrote what.
+- [pr-authoring](pr-authoring/README.md): a lemon opens its own PR as a draft, marks it ready once its reviewer is done, edits its description safely, and keeps your private setup out of public repos.
 - [review-workflow](review-workflow/README.md): every comment a lemon might post on a PR is drafted in a review doc and posted only once you approve it.
 - [draft-for-approval](draft-for-approval/README.md): a lemon drafts any text it would send on your behalf, and sends only what you check.
 
