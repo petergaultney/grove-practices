@@ -19,7 +19,7 @@ Except for the replies under What needs no draft, post a comment, reply or revie
 Two kinds of reply are posted directly, without a draft:
 
 - the author's reply to the user in a thread the user started on the PR, long or short, including one that disagrees;
-- a reply that only reports that the requested change was made, with the commit and how you checked it, since it tells the person who asked for the change nothing new.
+- a reply that only says a requested change was made, with the commit and how you checked it: the author reporting its fix, or the reviewer who asked for the change confirming it. It adds nothing to a request already made.
 
 Each of the user's threads on the PR gets one answer, not one from each lemon. When one of the user's lemons wrote the PR, its author answers. On a PR none of the user's lemons wrote, no lemon answers by default. Any other lemon, a reviewer included, answers only when the user names it, and its reply still goes through a draft.
 
