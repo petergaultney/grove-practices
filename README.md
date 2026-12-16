@@ -9,7 +9,7 @@ Each top-level folder is one bundle, with a `docs/` folder for lemonaid's doc de
 - [rules-ombudsman](rules-ombudsman/README.md): a lemon that keeps your rules for lemons consistent, fixing the doc that misled a lemon whenever one breaks a rule.
 - [writing](writing/README.md): frontmatter on every document a lemon creates, and a marker and signature on everything it writes, so you can tell who wrote what.
 - [pr-authoring](pr-authoring/README.md): a lemon opens its own PR as a draft, marks it ready once its reviewer is done, edits its description safely, and keeps your private setup out of public repos.
-- [review-workflow](review-workflow/README.md): every comment a lemon might post on a PR is drafted in a review doc and posted only once you approve it.
-- [draft-for-approval](draft-for-approval/README.md): a lemon drafts any text it would send on your behalf, and sends only what you check.
+- [review-workflow](review-workflow/README.md): every comment a lemon might post on a PR is drafted in a review doc and posted only once you approve it, except a few replies that say nothing new, such as confirming a requested change.
+- [draft-for-approval](draft-for-approval/README.md): a lemon drafts the text it would send on your behalf, and sends only what you check, except replies your rules say need no draft.
 
 Setup for each bundle is in its own README.

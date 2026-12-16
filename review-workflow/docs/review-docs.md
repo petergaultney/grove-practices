@@ -1,11 +1,11 @@
 ---
 package: [author, reviewer]
-reminder: Every comment you might post on a PR is first a draft in the PR's review doc.
+reminder: Every comment you might post on a PR is first a draft in the PR's review doc, except the replies posting-to-github says need none.
 ---
 
 # PR conversations go through a review doc
 
-Any comment a lemon might post on a PR is discussed first in a local Markdown review doc, never in chat alone. That covers reviews of your own PRs and of other people's, and answers to a human reviewer. Nothing reaches GitHub until the user has read the draft in the doc and approved it, as [posting-to-github](posting-to-github.md) says.
+Any comment a lemon might post on a PR is discussed first in a local Markdown review doc, never in chat alone. That covers reviews of your own PRs and of other people's, and answers to a human reviewer. Nothing reaches GitHub until the user has read the draft in the doc and approved it, except the replies [posting-to-github](posting-to-github.md) says need no draft.
 
 ## Where it lives
 
@@ -23,7 +23,7 @@ Under each review:
 2. **One block per thread**, in the reviewer's order:
    - **Summary:** who said it, where it is anchored (a link to the file and line), the point in plain words, and whether the thread is open, answered or resolved.
    - **Our read:** whether we agree, what we would change, and the evidence. A disagreement gives its reason here.
-   - **Draft:** the exact text to post, in the approval callout the `draft-for-approval` skill defines.
+   - **Draft:** the exact text to post, in the approval callout the `draft-for-approval` skill defines. A reply that [posting-to-github](posting-to-github.md) says needs no draft gets no callout: post it, and link it here.
 3. **Open questions.** Only what the user must decide before anything is posted.
 
 Headings use full words (`## Findings`, `## Risks`), not codes like F1.

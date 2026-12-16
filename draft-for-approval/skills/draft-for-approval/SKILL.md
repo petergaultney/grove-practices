@@ -1,11 +1,13 @@
 ---
 name: draft-for-approval
-description: Use before sending a short piece of text outward on the user's behalf, such as a PR comment or reply, a chat message, an email, or a note to a teammate. Not for whole documents. Draft the text in a Markdown file with an approval checkbox, and send only what the user has checked.
+description: Use before sending a short piece of text outward on the user's behalf, such as a PR comment or reply, a chat message, an email, or a note to a teammate. Not for whole documents, or for replies your user's rules say need no draft. Draft the text in a Markdown file with an approval checkbox, and send only what the user has checked.
 ---
 
 # Draft for approval
 
 Anything you send to a person on the user's behalf, the user should understand first. So each piece of outbound text is drafted in a Markdown file, with the context needed to judge it and an empty approval checkbox. The user checks the box, and you send only what is checked.
+
+Some replies need no draft, such as a PR reply that only says a requested change was made. Send those directly: for a PR, the review-workflow bundle's `posting-to-github.md` lists them, and your user's docs may name others.
 
 This is for pieces of text sent one at a time. A whole document the user reviews goes through comments or edits to that document instead.
 

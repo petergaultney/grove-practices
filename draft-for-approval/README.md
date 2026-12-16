@@ -1,6 +1,6 @@
 # draft-for-approval
 
-A lemon drafts every piece of text it would send on your behalf (a PR comment, a chat message, an email) in a Markdown file, each with an approval checkbox. It sends only what you check, exactly as it reads when you check it, so you can rewrite a draft in place before approving it.
+A lemon drafts every piece of text it would send on your behalf (a PR comment, a chat message, an email) in a Markdown file, each with an approval checkbox. It sends only what you check, exactly as it reads when you check it, so you can rewrite a draft in place before approving it. A reply your rules say needs no draft, such as one confirming that a requested change was made, goes out directly.
 
 The bundle is one skill, `draft-for-approval`.
 
