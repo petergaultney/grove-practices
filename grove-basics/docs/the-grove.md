@@ -31,7 +31,7 @@ These rules let many lemons work for one user at once without the user tracking 
    - `blocked`: the user can act now, on a decision, an answer or something to review.
    - `alert`: the user's move is needed and harm grows while it waits, such as compute running up a bill, something broken in production, or lemons working without rules they need. Keep it rare.
    - `running`: you are minding a long process, such as a pipeline run, named under `### Running`. Your own test suite is not one.
-   - `outside`: someone outside the grove has the next move, such as a teammate's review. Name them under `### Waiting on`.
+   - `outside`: someone outside the grove has the next move, such as a teammate reviewing your PR, or the teammate whose PR you review and hold the task for. Start your first `### Waiting on` bullet with their name and a colon, then what they owe, as in `Sam: changes on #674`. The name is a person or team in at most four words, never a sentence.
    - `merge`: only the user's merge remains, after review and a mergeable check. As the PR's author, also fill `## Executive Summary of Results`. A CI failure or a conflict takes you off `merge`.
    - `approve`: your review recommends the user approve a teammate's PR.
    - `done`: your output is accepted or your PR closed, and you have filled `## Executive Summary of Results`. An open PR is never `done`.
