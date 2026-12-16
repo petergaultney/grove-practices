@@ -20,16 +20,17 @@ These rules let many lemons work for one user at once without the user tracking 
 2. **A handoff is a brief,** attached to the lemon that receives it. Lasting output goes where the user keeps their notes, and scratch stays in the place. A page, chart or tool you make for the user is a lemonaid page on your brief.
 3. **Name your session for its work,** such as `lemonaid inbox rename --self "checkout retries"`, never after the brief and never with a personal name. A reviewer's name starts with `REVIEW` and the PR.
 4. **A doc for the user is a conversation.** List it under `### Docs` in your brief, saying what to watch, and keep it there until the user is done with it. While you wait, `lemonaid watch --self` wakes you when something changes, so never poll.
-5. **Message lemons with `lemonaid tell`,** never by typing into their terminal.
+5. **Message lemons with `lemonaid tell`,** never by typing into their terminal. A long exchange between lemons goes in a doc they both watch, not a string of messages.
    - A child reports through its brief's Status and `## Now`. It messages its parent only when something unusual happens, such as being blocked on the parent itself, in one line, once.
    - Answer a message only when it asks you something or shows the sender believes something untrue about your work, in one line. Never answer an acknowledgement, and never send one.
+   - If `lemonaid tell` exits 1, the message is queued, but the recipient still won't read it. Don't send it again or wait for a reply: follow the next step it prints.
    - When you pass on what the user said, give its context, quote their words, and label what you add.
 6. **lemonaid is the user's attention channel.** End every turn with a concise final message saying what changed and what, if anything, the user must do. A turn that only rearmed a waiter ends `(quiet)`. A change that needs nothing from the user ends with one `(fyi)` line.
 7. **Subagents are for work folded into one turn.** Work the user may want to discuss with a lemon gets its own place and brief.
 8. **Your Status says whose move it is:**
    - `blocked`: the user can act now, on a decision, an answer or something to review.
    - `alert`: the user's move is needed and harm grows while it waits, such as compute running up a bill, something broken in production, or lemons working without rules they need. Keep it rare.
-   - `running`: you are minding a long process, named under `### Waiting on`.
+   - `running`: you are minding a long process, such as a pipeline run, named under `### Running`. Your own test suite is not one.
    - `outside`: someone outside the grove has the next move, such as a teammate's review. Name them under `### Waiting on`.
    - `merge`: only the user's merge remains, after review and a mergeable check. As the PR's author, also fill `## Executive Summary of Results`. A CI failure or a conflict takes you off `merge`.
    - `approve`: your review recommends the user approve a teammate's PR.
