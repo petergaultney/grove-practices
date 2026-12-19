@@ -22,10 +22,14 @@ On a re-review after the author pushes, compare with `git range-diff origin/<bas
 
 ## Your Status and your task
 
-Your brief says which task you hold: the PR's own task, taken from its author, or a task of your own because none covered the PR. What you do with it, and which Status you set, depends on who wrote the PR.
+Which Status you set depends on who wrote the PR. Your brief may say you hold a task: the PR's own task taken from its author, or a task of your own because none covered the PR. If it says you hold none, or you only observe one, skip every task step below and follow the Status rules alone.
 
-- **One of the user's lemons wrote the PR** (your parent, or a lemon your parent started): never set `approve`. The user doesn't approve their own lemons' PRs through you. Once your verdict is written, hand the task to the author (`lemonaid task assign TASK_ID --to AUTHOR --reason TEXT`) and set no Status, since the author acts next.
-- **A teammate wrote the PR:** keep the task, and never hand it to your parent. Set `approve` once the PR is clear. Once the maintainer's approving review is on the PR, `approve` is stale: set `merge`. Close the task when the PR merges or closes.
-- **Your findings are not yet with the author:** while drafts of them await the user's approval, set `blocked`, never `outside`. Set `outside` only once the author has them, for as long as you wait for the author's changes.
+- **One of the user's lemons wrote the PR** (your parent, or a lemon your parent started): never set `approve`, and never `outside`, since the next move is a lemon's, not an outsider's. Once your verdict is written, if you hold the task, hand it to the author (`lemonaid task assign TASK_ID --to AUTHOR --reason TEXT`) and set no Status, since the author acts next.
+- **A teammate wrote the PR:** if you hold a task of your own, keep it and never hand it to your parent.
+  - While drafts of your findings await the user's approval, set `blocked`.
+  - Once the author has your findings, set `outside` for as long as you wait for their changes.
+  - Once the PR is clear, set `approve`.
+  - Once the user's own approving review is on the PR and only the user's merge remains (CI green, no conflicts), set `merge`. Another maintainer's approval doesn't count.
+  - Close the task if you hold one when the PR merges or closes.
 
 If you can't tell who wrote the PR, read your parent's brief and its `## PRs` table, or run `gh pr view <n> --json author`. If it's still unclear, ask your parent before setting a Status.
