@@ -8,7 +8,7 @@ The bundle is four docs, delivered by lemonaid's [doc delivery](https://github.c
 |---|---|---|
 | `review-docs.md` | `author`, `reviewer` | Where a PR's review doc lives, its sections, and who owns it. |
 | `posting-to-github.md` | `author`, `reviewer` | Post only approved drafts, in their existing thread, and which replies need no draft. Brought back before any `gh pr comment`, `gh pr review`, `gh api` post to a PR or GraphQL comment or review mutation, and that first call is refused until the lemon has read it. |
-| `reviewing.md` | `reviewer` | Review the problem, approach, correctness and risk before line-level findings. |
+| `reviewing.md` | `reviewer` | Review the problem, approach, correctness and risk before line-level findings, and which Status and task handling follow from who wrote the PR. |
 | `starting-a-reviewer.md` | `author` | The reviewer of your own PR starts beside you, in a new window of your place, never in a place of its own. Brought back before a `lemonaid place open` with a `review/` key. The first such call in each context window is refused until the lemon has read it, for every lemon in `packages` mode. |
 
 It relies on the [draft-for-approval](../draft-for-approval/README.md) bundle for the draft format, so turn that on too.
