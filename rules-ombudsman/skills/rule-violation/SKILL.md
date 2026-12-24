@@ -7,7 +7,7 @@ description: Use when your user invokes it, or tells you that you broke one of t
 
 The rules ombudsman is a lemon that owns the docs' share of a broken rule. It finds why the docs let you break it, fixes the doc that owns the rule, and replies to you. The cause might be a contradiction, a misleading example, a rule you read too late or never, or a stale copy loaded when your session started. Your part is to report clearly, fix your own work, and keep going.
 
-This is for a rule that is already written down. If your user is giving you a new rule, follow their instructions for recording one instead.
+This is for a rule that is already written down. If your user is giving you a new rule, use the `rule-suggestion` skill if you have it, or otherwise follow their instructions for recording one.
 
 ## 1. Find the rule
 
