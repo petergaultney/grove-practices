@@ -1,1 +1,1 @@
-optional = ["rule-violation", "one-rule-one-place"]
+optional = ["rule-violation", "rule-suggestion", "one-rule-one-place"]

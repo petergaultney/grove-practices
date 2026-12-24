@@ -2,12 +2,13 @@
 
 A long-lived lemon that keeps your rules for lemons consistent. When a lemon breaks a written rule, it reports to the ombudsman, which finds the doc that misled it and fixes the doc that owns the rule. Every rule lives in one place, so a change edits one file and copies can't drift apart.
 
-The bundle is one doc and two skills:
+The bundle is one doc and three skills:
 
 | Part | How it's delivered | What it covers |
 |---|---|---|
 | `docs/ombudsman.md` | doc, `ombudsman` package | The ombudsman's job: verify the user's words, find the doc cause, fix the owner, reply once, log the report, and run lemonaid's rule check. |
 | `skills/rule-violation` | skill | A lemon that broke a rule sends the ombudsman one message with the rule, what it did, what led it there, its transcript and its return address, then fixes its own work and goes on. |
+| `skills/rule-suggestion` | skill | A lemon given a new rule, or that notices a gap, writes one file in the user's rule-suggestions folder with the user's words, the suggested rule and its transcript. The ombudsman reviews the folder in batches. |
 | `skills/one-rule-one-place` | skill | Before changing a rule, find every file that states it, edit only its owner, and turn the copies into pointers. |
 
 ## Turning it on
@@ -29,7 +30,7 @@ path = "~/src/grove-practices/rules-ombudsman/skills"
 ```
 
 ```sh
-lemonaid skills install rule-violation one-rule-one-place
+lemonaid skills install rule-violation rule-suggestion one-rule-one-place
 ```
 
 The skills are optional in their source, so they install only when named.
@@ -54,3 +55,5 @@ To have lemonaid's rule check report likely breaks to it, follow lemonaid's [rul
 ## Making it yours
 
 Add a table of which file owns each rule, and point the `one-rule-one-place` skill at it in an overlay (`~/.lemons/skills/one-rule-one-place/overlay.md`). Name your lemon docs' folders there too, so the search covers them.
+
+Suggestions go in `~/.lemons/rule-suggestions/` unless an overlay of `rule-suggestion` (`~/.lemons/skills/rule-suggestion/overlay.md`) names another folder. Pick one every lemon can write and the ombudsman can read. If your always-loaded docs tell lemons to write your feedback into the docs themselves, point them at `rule-suggestion` instead, so the folder gets every new rule.
