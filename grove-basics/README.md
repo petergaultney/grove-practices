@@ -7,7 +7,7 @@ The bundle is two docs, delivered by lemonaid's [doc delivery](https://github.co
 | Doc | Package | What it covers |
 |---|---|---|
 | `the-grove.md` | `grove` | The rules: places, briefs, session names, docs as conversations, messaging, final messages, Statuses, watching PRs and starting reviewers. |
-| `asking-the-user.md` | `grove` | Every question for the user is a section in a decisions doc, linked from the brief. Brought back on `lemonaid brief bullet` and `lemonaid brief status`, which a lemon runs to add a Needs bullet or set its Status. |
+| `asking-the-user.md` | `grove` | A choice or text to approve is a section in a decisions doc, however short, and any other question the user can answer in a line is a thread in the brief. The brief's Needs points to each. Brought back on `lemonaid brief ask`, `lemonaid brief bullet` and `lemonaid brief status`, which a lemon runs to ask, add a Needs bullet or set its Status. |
 
 How the control center and leads work is in the [hq-and-leads](../hq-and-leads/README.md) bundle. lemonaid's own `brief` skill has the commands. These docs are the practice on top of them. The [review-workflow](../review-workflow/README.md) and [draft-for-approval](../draft-for-approval/README.md) bundles fit with this one, and its rules point to them.
 
